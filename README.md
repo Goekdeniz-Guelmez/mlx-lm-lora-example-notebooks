@@ -42,7 +42,13 @@ Coming soon! Examples including:
 ### 3. Reinforcement Learning
 Located in `rl/`
 
-Coming soon! Examples including:
+- **Qwen3_5-0_8B_Three_Phase_GRPO.ipynb**: One policy trained with GRPO in three phases (explore, exploit, refine)
+  - Per-phase temperature, group size, learning rate, KL penalty and reward weights
+  - KL reference re-anchored after every phase
+  - Held-out gate that accepts or rolls back each phase
+  - Refinement on problems the model only solves sometimes
+
+More examples coming soon, including:
 - Proximal Policy Optimization (PPO)
 - Reward-based training
 - Multi-turn dialogue optimization
